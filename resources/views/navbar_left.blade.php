@@ -26,7 +26,7 @@ li.menu-item a {
     <div class="app-brand demo">
         <a href="/" class="app-brand-link">
             <span class="app-brand-logo demo">
-                <img src="{{ $logoUrl }}" alt="CheckIn" width="150px" class="icon-nav" />
+                <div class="text-truncate">Home</div>
             </span>
         </a>
 
@@ -41,14 +41,14 @@ li.menu-item a {
 
         <li class="menu-item" >
             <a href="#" class="menu-link">
-                <img src="#" alt="CheckIn" class="icon-nav" />                
+                <i class="bi bi-person-fill"></i>               
                 <div class="text-truncate">Torneos</div>
             </a>
         </li>
 
         <li class="menu-item">
             <a href="#" class="menu-link">
-                <img src="#" alt="CheckIn" class="icon-nav" />
+                <i class="bi bi-person-fill"></i>
                 <div class="text-truncate">Jugadores</div>
             </a>
         </li>
@@ -60,7 +60,7 @@ li.menu-item a {
 
         <li class="menu-item">
             <a href="#" class="menu-link" aria-disabled="true">
-                <img src="#" alt="CheckIn" class="icon-nav" />                
+                <i class="bi bi-person-fill"></i>              
                 <div class="text-truncate" data-i18n="Tables">Ranking</div>
             </a>
         </li>
@@ -68,28 +68,28 @@ li.menu-item a {
     
         <li class="menu-item">
             <a href="#" class="menu-link disabled" aria-disabled="true">
-                <img src="#" alt="CheckIn" class="icon-nav" />                
+                <i class="bi bi-person-fill"></i>             
                 <div class="text-truncate" data-i18n="Tables">Sedes</div>
             </a>
         </li>
 
         <li class="menu-item">
             <a href="#" class="menu-link disabled" aria-disabled="true">
-                <img src="#" alt="CheckIn" class="icon-nav" />                
+                <i class="bi bi-person-fill"></i>                
                 <div class="text-truncate" data-i18n="Tables">Sponsors</div>
             </a>
         </li>
 
         <li class="menu-item">
             <a href="#" class="menu-link disabled" aria-disabled="true">
-                <img src="#" alt="CheckIn" class="icon-nav" />                
+                <i class="bi bi-person-fill"></i>               
                 <div class="text-truncate" data-i18n="Tables">Finanzas</div>
             </a>
         </li>
 
         <li class="menu-item">
             <a href="#" class="menu-link">
-                <img src="#" alt="CheckIn" class="icon-nav" />
+                <i class="bi bi-person-fill"></i>
                 <div class="text-truncate" data-i18n="Alerts">Clientes</div>
             </a>
         </li>
@@ -97,7 +97,7 @@ li.menu-item a {
 
         <li class="menu-item">
             <a href="#" class="menu-link">
-                <img src="#" alt="CheckIn" class="icon-nav" />
+                <i class="bi bi-person-fill"></i>
                 <div class="text-truncate" data-i18n="Alerts">usuarios</div>
             </a>
         </li>
@@ -105,7 +105,7 @@ li.menu-item a {
 
         <li class="menu-item">
             <a href="#" class="menu-link">
-                <img src="#" alt="CheckIn" class="icon-nav" />
+                <i class="bi bi-person-fill"></i>
                 <div class="text-truncate" data-i18n="Alerts">roles y permisos</div>
             </a>
         </li>
@@ -113,7 +113,7 @@ li.menu-item a {
     
         <li class="menu-item">
             <a href="#" class="menu-link" aria-disabled="true">
-                <img src="#" alt="CheckIn" class="icon-nav" />                
+                <i class="bi bi-person-fill"></i>                
                 <div class="text-truncate" data-i18n="Tables">Integraciones</div>
             </a>
         </li>
