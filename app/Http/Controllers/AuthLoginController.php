@@ -32,7 +32,7 @@ class AuthLoginController extends Controller
         // Intentar iniciar sesión con las credenciales
         if (Auth::attempt($credentials)) {
             // Si la autenticación es exitosa, redirigir al dashboard o a otra página
-            return redirect()->intended('/');
+            return redirect()->intended('/admin');
         }
 
         // Si las credenciales no son correctas, redirigir de nuevo al formulario de inicio de sesión con un error
@@ -44,6 +44,6 @@ class AuthLoginController extends Controller
     public function logout(Request $request)
     {
         Auth::logout();
-        return redirect('/');
+        return redirect('/admin');
     }
 }
