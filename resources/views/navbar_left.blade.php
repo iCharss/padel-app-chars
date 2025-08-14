@@ -23,98 +23,91 @@ li.menu-item a {
 @endphp
 
 <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
-    <div class="app-brand demo">
-        <a href="/admin" class="app-brand-link">
-            <span class="app-brand-logo demo">
-                <div class="text-truncate">Home</div>
-            </span>
-        </a>
-
-        <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
-            <i class="bx bx-chevron-left bx-sm d-flex align-items-center justify-content-center"></i>
-        </a>
-    </div>
-
-    <div class="menu-inner-shadow"></div>
 
     <ul class="menu-inner py-1">
 
+        <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">General</span>
+        </li>
+
         <li class="menu-item" >
-            <a href="#" class="menu-link">
+            <a href="/admin" class="menu-link d-flex gap-2">
+                <i class="bi bi-person-fill"></i>               
+                <div class="text-truncate">Home</div>
+            </a>
+        </li>
+
+        <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">Organización</span>
+        </li>
+
+        <li class="menu-item" >
+            <a href="#" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>               
                 <div class="text-truncate">Torneos</div>
             </a>
         </li>
 
         <li class="menu-item">
-            <a href="#" class="menu-link">
+            <a href="#" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>
                 <div class="text-truncate">Jugadores</div>
             </a>
         </li>
 
-
-        <li class="menu-header small text-uppercase">
-            <span class="menu-header-text">Finanzas</span>
-        </li>
-
         <li class="menu-item">
-            <a href="#" class="menu-link" aria-disabled="true">
+            <a href="#" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>              
-                <div class="text-truncate" data-i18n="Tables">Ranking</div>
+                <div class="text-truncate">Ranking</div>
             </a>
         </li>
 
     
         <li class="menu-item">
-            <a href="#" class="menu-link disabled" aria-disabled="true">
+            <a href="#" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>             
-                <div class="text-truncate" data-i18n="Tables">Sedes</div>
+                <div class="text-truncate">Sedes</div>
             </a>
         </li>
 
         <li class="menu-item">
-            <a href="#" class="menu-link disabled" aria-disabled="true">
+            <a href="#" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>                
-                <div class="text-truncate" data-i18n="Tables">Sponsors</div>
+                <div class="text-truncate">Sponsors</div>
             </a>
         </li>
 
         <li class="menu-item">
-            <a href="#" class="menu-link disabled" aria-disabled="true">
+            <a href="#" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>               
-                <div class="text-truncate" data-i18n="Tables">Finanzas</div>
+                <div class="text-truncate">Finanzas</div>
             </a>
         </li>
 
+        <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">Admin</span>
+        </li>
+
         <li class="menu-item">
-            <a href="#" class="menu-link">
+            <a href="#" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>
                 <div class="text-truncate" data-i18n="Alerts">Clientes</div>
             </a>
         </li>
 
 
-        <li class="menu-item">
-            <a href="#" class="menu-link">
+        <li class="menu-item {{ request()->routeIs('users.index') ? 'active' : '' }}">
+            <a href="{{ route('users.index') }}" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>
-                <div class="text-truncate" data-i18n="Alerts">usuarios</div>
+                <div class="text-truncate" data-i18n="Alerts">Usuarios</div>
             </a>
         </li>
 
 
         <li class="menu-item">
-            <a href="#" class="menu-link">
+            <a href="#" class="menu-link d-flex gap-2">
                 <i class="bi bi-person-fill"></i>
-                <div class="text-truncate" data-i18n="Alerts">roles y permisos</div>
-            </a>
-        </li>
-
-    
-        <li class="menu-item">
-            <a href="#" class="menu-link" aria-disabled="true">
-                <i class="bi bi-person-fill"></i>                
-                <div class="text-truncate" data-i18n="Tables">Integraciones</div>
+                <div class="text-truncate" data-i18n="Alerts">Roles y permisos</div>
             </a>
         </li>
         
